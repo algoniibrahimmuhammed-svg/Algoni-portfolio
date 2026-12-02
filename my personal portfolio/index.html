@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The personal portfolio of Algoni Ibrahim Muhammed, a Computer Science student and aspiring web developer.">
+    <title>Algoni Ibrahim Muhammed | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                <span>AIM</span><span class="logo-dot">.</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About Me</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#siwes" class="nav-link">SIWES Journey</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">Let's Talk <i class="fas fa-arrow-right"></i></a>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section class="hero section" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <p class="intro-label">
+                        <span class="status-dot"></span>
+                        COMPUTER SCIENCE STUDENT
+                    </p>
+
+                    <h1>
+                        Hello, I'm<br>
+                        <span>Algoni Ibrahim</span><br>
+                        Muhammed.
+                    </h1>
+
+                    <h2>Web Development Enthusiast</h2>
+
+                    <p class="hero-description">
+                        I am a 300 Level Computer Science student at the
+                        University of Maiduguri, passionate about technology,
+                        creativity and building useful digital experiences.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            Explore My Work <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                        <a href="#contact" class="btn btn-outline">
+                            Contact Me
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="mailto:walzamzam01@gmail.com" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+
+                        <a href="https://www.tiktok.com/@arabjago"
+                           target="_blank" rel="noopener noreferrer"
+                           aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+
+                        <a href="#contact" aria-label="Contact">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+
+
+                <div class="hero-image">
+                    <div class="image-background"></div>
+
+                    <!-- Replace profile.jpg with your actual photo filename -->
+                    <img src="pic.jpeg"
+                         alt="Portrait of Algoni Ibrahim Muhammed"
+                         class="profile-image"
+                         onerror="this.style.display='none'; document.getElementById('photo-fallback').style.display='flex';">
+
+                    <div class="photo-fallback" id="photo-fallback">
+                        <i class="fas fa-user"></i>
+                        <span>Add Your Photo</span>
+                    </div>
+
+                    <div class="floating-card">
+                        <i class="fas fa-code"></i>
+                        <div>
+                            <strong>Learning & Building</strong>
+                            <small>One step at a time</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about section" id="about">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">GET TO KNOW ME</span>
+                    <h2>About <span>Me</span></h2>
+                    <p>A little introduction about who I am and what I do.</p>
+                </div>
+
+                <div class="about-content">
+
+                    <div class="about-text">
+                        <h3>Driven by curiosity, powered by technology.</h3>
+
+                        <p>
+                            My name is <strong>Algoni Ibrahim Muhammed</strong>.
+                            I am a 300 Level Computer Science student at the
+                            University of Maiduguri, Nigeria.
+                        </p>
+
+                        <p>
+                            I have a growing interest in web development and
+                            enjoy learning how websites are designed,
+                            structured and brought to life using technology.
+                        </p>
+
+                        <p>
+                            Through my SIWES training at GiiT Computer LTD,
+                            I am gaining practical exposure to web development
+                            and improving my technical knowledge.
+                        </p>
+
+                        <p>
+                            My goal is to keep learning, develop my skills and
+                            become a competent technology professional capable
+                            of creating meaningful digital solutions.
+                        </p>
+
+                        <a href="#contact" class="text-link">
+                            Get in touch <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+
+                    <div class="about-details">
+
+                        <div class="detail-card">
+                            <i class="fas fa-user-graduate"></i>
+                            <div>
+                                <small>Institution</small>
+                                <strong>University of Maiduguri</strong>
+                            </div>
+                        </div>
+
+                        <div class="detail-card">
+                            <i class="fas fa-book-open"></i>
+                            <div>
+                                <small>Department</small>
+                                <strong>Computer Science</strong>
+                            </div>
+                        </div>
+
+                        <div class="detail-card">
+                            <i class="fas fa-layer-group"></i>
+                            <div>
+                                <small>Academic Level</small>
+                                <strong>300 Level</strong>
+                            </div>
+                        </div>
+
+                        <div class="detail-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <small>Location</small>
+                                <strong>Maiduguri, Borno State, Nigeria</strong>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SKILLS SECTION -->
+        <section class="skills section" id="skills">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">WHAT I AM LEARNING</span>
+                    <h2>My <span>Skills</span></h2>
+                    <p>Technologies and areas I am developing my knowledge in.</p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <h3>HTML</h3>
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                             alt="HTML icon">
+                        <p>Web page structure</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>CSS</h3>
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+                             alt="CSS icon">
+                        <p>Styling and layouts</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>JavaScript</h3>
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                             alt="JavaScript icon">
+                        <p>Interactive web pages</p>
+                    </div>
+
+                    <div class="skill-card">
+    <h3>Web Development</h3>
+    <i class="fas fa-laptop-code web-dev-icon"></i>
+    <p>Building web experiences</p>
+</div>
+
+                </div>
+
+                <p class="skills-note">
+                    <i class="fas fa-info-circle"></i>
+                    These are areas I am currently learning and developing.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section class="projects section" id="projects">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">MY WORK</span>
+                    <h2>Projects & <span>Practice</span></h2>
+                    <p>Some project ideas and practical exercises I can develop as I learn.</p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+                        <div class="project-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+
+                        <div class="project-content">
+                            <span class="project-tag">PRACTICE CONCEPT</span>
+                            <h3>Personal Portfolio Website</h3>
+                            <p>
+                                A personal website concept designed to introduce
+                                my background, skills, learning journey and
+                                contact information.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <article class="project-card">
+                        <div class="project-icon">
+                            <i class="fas fa-address-card"></i>
+                        </div>
+
+                        <div class="project-content">
+                            <span class="project-tag">PRACTICE CONCEPT</span>
+                            <h3>Student Profile Page</h3>
+                            <p>
+                                A proposed web page for presenting student
+                                information, academic details and basic
+                                profile information.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <article class="project-card">
+                        <div class="project-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+
+                        <div class="project-content">
+                            <span class="project-tag">LEARNING PROJECT</span>
+                            <h3>Interactive Web Page</h3>
+                            <p>
+                                A learning concept focused on using JavaScript
+                                to introduce simple interactions and improve
+                                the user experience.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="project-disclaimer">
+                    Note: These are practice concepts, not claims of completed client projects.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- SIWES SECTION -->
+        <section class="siwes section" id="siwes">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">INDUSTRIAL TRAINING</span>
+                    <h2>My <span>SIWES Journey</span></h2>
+                    <p>Connecting classroom knowledge with practical experience.</p>
+                </div>
+
+                <div class="siwes-card">
+
+                    <div class="siwes-header">
+                        <div class="siwes-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+
+                        <div>
+                            <span class="section-label">TRAINING ORGANIZATION</span>
+                            <h3>GiiT Computer LTD</h3>
+                            <p>Web Development</p>
+                        </div>
+                    </div>
+
+                    <div class="siwes-divider"></div>
+
+                    <div class="siwes-info">
+
+                        <div class="siwes-info-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <small>Start Date</small>
+                                <strong>20 October</strong>
+                            </div>
+                        </div>
+
+                        <div class="siwes-info-item">
+                            <i class="fas fa-calendar-check"></i>
+                            <div>
+                                <small>Completion Date</small>
+                                <strong>20 January</strong>
+                            </div>
+                        </div>
+
+                        <div class="siwes-info-item">
+                            <i class="fas fa-laptop-code"></i>
+                            <div>
+                                <small>Training Field</small>
+                                <strong>Web Development</strong>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="siwes-description">
+                        <h4>My Training Goals</h4>
+                        <p>
+                            My SIWES programme at GiiT Computer LTD provides
+                            an opportunity to gain practical exposure to
+                            web development. I aim to strengthen my
+                            understanding of web technologies, improve my
+                            problem-solving abilities and gain experience
+                            working in a professional environment.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ACHIEVEMENTS SECTION -->
+        <section class="achievements section" id="achievements">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">MY PROGRESS</span>
+                    <h2>Learning & <span>Achievements</span></h2>
+                    <p>My academic background and ongoing development.</p>
+                </div>
+
+                <div class="achievement-grid">
+
+                    <div class="achievement-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>University Education</h3>
+                        <p>
+                            Studying Computer Science at the University
+                            of Maiduguri.
+                        </p>
+                    </div>
+
+                    <div class="achievement-card">
+                        <i class="fas fa-code"></i>
+                        <h3>Technical Development</h3>
+                        <p>
+                            Building foundational knowledge in HTML,
+                            CSS, JavaScript and web development.
+                        </p>
+                    </div>
+
+                    <div class="achievement-card">
+                        <i class="fas fa-briefcase"></i>
+                        <h3>SIWES Training</h3>
+                        <p>
+                            Gaining practical industrial training
+                            experience at GiiT Computer LTD.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact section" id="contact">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">GET IN TOUCH</span>
+                    <h2>Let's <span>Connect</span></h2>
+                    <p>Have a question, opportunity or something to discuss? Feel free to reach out.</p>
+                </div>
+
+                <div class="contact-content">
+
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+
+                        <p>
+                            I am open to connecting with fellow students,
+                            developers and people interested in technology
+                            and learning.
+                        </p>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <small>Email Address</small>
+                                <a href="mailto:walzamzam01@gmail.com">
+                                    walzamzam01@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-tiktok"></i>
+                            </div>
+                            <div>
+                                <small>TikTok</small>
+                                <a href="https://www.tiktok.com/@arabjago"
+                                   target="_blank" rel="noopener noreferrer">
+                                    @arabjago
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <small>Location</small>
+                                <strong>Maiduguri, Borno State, Nigeria</strong>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <form class="contact-form" id="contact-form">
+
+                        <h3>Send Me a Message</h3>
+
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name"
+                                   placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email"
+                                   placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject"
+                                   placeholder="Enter message subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5"
+                                      placeholder="Write your message..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary submit-button">
+                            Send Message <i class="fas fa-paper-plane"></i>
+                        </button>
+
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="#home" class="logo footer-logo">
+                AIM<span class="logo-dot">.</span>
+            </a>
+
+            <p>
+                Designed and developed by Algoni Ibrahim Muhammed.
+            </p>
+
+            <div class="footer-socials">
+                <a href="mailto:walzamzam01@gmail.com" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+
+                <a href="https://www.tiktok.com/@arabjago"
+                   target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+            </div>
+
+            <p class="copyright">
+                &copy; <span id="year"></span> Algoni Ibrahim Muhammed. All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+    <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+</body>
+</html>
+
+</body>
+</html>
